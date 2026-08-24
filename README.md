@@ -18,7 +18,7 @@ Access DeepSeek V3 and R1 Pro API without limits via shared API key rotation.
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/deepseekbyp)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/deepseekbyp)
 
 > The archive password is shown on the download page.
 
